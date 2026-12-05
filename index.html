@@ -395,11 +395,11 @@
     <div class="screen" style="min-height:0; padding-bottom:0; padding-top:120px">
       <div class="section-intro rise">
         <h2 id="work-t">Selected work.</h2>
-        <p class="txt muted">Eight of ~40 projects — from controlled agent evaluations to sole-authored systems and team platforms I led, most of them running in production.</p>
+        <p class="txt muted">Nine of ~40 projects — from controlled agent evaluations to sole-authored systems and team platforms I led, most of them running in production.</p>
       </div>
     </div>
       <article class="screen" id="work-1" aria-labelledby="work-1-t">
-        <div class="screen-head"><span class="lbl">Selected work</span><span class="lbl muted">01 / 08</span></div>
+        <div class="screen-head"><span class="lbl">Selected work</span><span class="lbl muted">01 / 09</span></div>
         <div class="stage rise">
           <div class="col-l">
             <p class="lbl ember">Lead author · 2026</p>
@@ -424,8 +424,35 @@
           </div>
         </details>
       </article>
+      <article class="screen" id="work-9" aria-labelledby="work-9-t">
+        <div class="screen-head"><span class="lbl">Selected work</span><span class="lbl muted">02 / 09</span></div>
+        <div class="stage rise">
+          <div class="col-l">
+            <p class="lbl ember">Public benchmark · 2026</p>
+            <h3 class="h-title" id="work-9-t">Turkish legal LLM leaderboard</h3>
+            <dl class="facts"><div><dt class="lbl muted">Models</dt><dd class="lbl">25 on the public board</dd></div><div><dt class="lbl muted">Questions</dt><dd class="lbl">42 × 3 attempts</dd></div><div><dt class="lbl muted">Grading</dt><dd class="lbl">IRAC rubrics, cited sources checked</dd></div></dl>
+          </div>
+          <figure class="col-c" data-obj="ranks"><img class="obj" src="assets/objects/ranks.webp" width="840" height="840" alt="Rendered object: a ring of twenty-five stems of falling height, each topped by a node with three small points beside it" loading="lazy" decoding="async"></figure>
+          <div class="col-r">
+            <p class="b29">One answer tells you little. Ask each question three times and grade it the way a lawyer would.</p>
+            <div class="callout"><p class="lbl muted">Design decision</p><p class="txt">Every model runs under the same time limit; answers cut off by it are recovered from traces rather than quietly re-run.</p></div>
+          </div>
+        </div>
+        <div class="screen-foot">
+          <p class="lbl muted stack">Python · OpenRouter · model judge with IRAC rubrics · citation verification · Langfuse tracing · Kubernetes · Signal approval bot · Hugging Face Spaces</p>
+          <a class="ul" href="https://huggingface.co/spaces/newmindai/mecellem-legal-bench">See the leaderboard ↗</a>
+        </div>
+        <details class="more">
+          <summary class="ghost">Read more</summary>
+          <div class="cols">
+            <p class="txt">Mecellem Legal Bench measures language models on 42 questions drawn from real Turkish legal practice and written by lawyers. Each question is asked three times, and a model judge grades every answer against the question's rubric, step by step through the IRAC structure — issue, rule, application, conclusion — while the decisions and statutes it cites are checked against the source. The board reports the score, how consistently a model fully answers across its three attempts, and how long a typical answer takes.</p>
+            <p class="txt">New models are picked up as they are released: a detector proposes the run, one tap approves it, the benchmark runs overnight, and the result is published to the board with a plain-language write-up for lawyers. A separate internal benchmark of 101 lawyer-authored questions sits beside the public one; an audit of 314 of its criteria found 91% with only a generic failure condition, which led to stricter rubrics, and its data is pseudonymized with an NER model and OCR-verified redaction before any release.</p>
+            <p class="txt">Lesson — The rules for failure matter as much as the rubric. How timeouts and retries were counted moved one model's score by six points, so every model now runs under one rule.</p>
+          </div>
+        </details>
+      </article>
       <article class="screen" id="work-2" aria-labelledby="work-2-t">
-        <div class="screen-head"><span class="lbl">Selected work</span><span class="lbl muted">02 / 08</span></div>
+        <div class="screen-head"><span class="lbl">Selected work</span><span class="lbl muted">03 / 09</span></div>
         <div class="stage rise">
           <div class="col-l">
             <p class="lbl ember">Sole author · 2026</p>
@@ -450,7 +477,7 @@
         </details>
       </article>
       <article class="screen" id="work-3" aria-labelledby="work-3-t">
-        <div class="screen-head"><span class="lbl">Selected work</span><span class="lbl muted">03 / 08</span></div>
+        <div class="screen-head"><span class="lbl">Selected work</span><span class="lbl muted">04 / 09</span></div>
         <div class="stage rise">
           <div class="col-l">
             <p class="lbl ember">Sole maintainer</p>
@@ -476,7 +503,7 @@
         </details>
       </article>
       <article class="screen" id="work-4" aria-labelledby="work-4-t">
-        <div class="screen-head"><span class="lbl">Selected work</span><span class="lbl muted">04 / 08</span></div>
+        <div class="screen-head"><span class="lbl">Selected work</span><span class="lbl muted">05 / 09</span></div>
         <div class="stage rise">
           <div class="col-l">
             <p class="lbl ember">Lead contributor</p>
@@ -502,7 +529,7 @@
         </details>
       </article>
       <article class="screen" id="work-5" aria-labelledby="work-5-t">
-        <div class="screen-head"><span class="lbl">Selected work</span><span class="lbl muted">05 / 08</span></div>
+        <div class="screen-head"><span class="lbl">Selected work</span><span class="lbl muted">06 / 09</span></div>
         <div class="stage rise">
           <div class="col-l">
             <p class="lbl ember">Sole author</p>
@@ -527,7 +554,7 @@
         </details>
       </article>
       <article class="screen" id="work-6" aria-labelledby="work-6-t">
-        <div class="screen-head"><span class="lbl">Selected work</span><span class="lbl muted">06 / 08</span></div>
+        <div class="screen-head"><span class="lbl">Selected work</span><span class="lbl muted">07 / 09</span></div>
         <div class="stage rise">
           <div class="col-l">
             <p class="lbl ember">Author</p>
@@ -552,7 +579,7 @@
         </details>
       </article>
       <article class="screen" id="work-7" aria-labelledby="work-7-t">
-        <div class="screen-head"><span class="lbl">Selected work</span><span class="lbl muted">07 / 08</span></div>
+        <div class="screen-head"><span class="lbl">Selected work</span><span class="lbl muted">08 / 09</span></div>
         <div class="stage rise">
           <div class="col-l">
             <p class="lbl ember">Sole author</p>
@@ -577,7 +604,7 @@
         </details>
       </article>
       <article class="screen" id="work-8" aria-labelledby="work-8-t">
-        <div class="screen-head"><span class="lbl">Selected work</span><span class="lbl muted">08 / 08</span></div>
+        <div class="screen-head"><span class="lbl">Selected work</span><span class="lbl muted">09 / 09</span></div>
         <div class="stage rise">
           <div class="col-l">
             <p class="lbl ember">Sole author</p>
@@ -859,6 +886,18 @@
       C.ball([0, 0, 0], 4000, 0.7, 0.1);
       for (let i = 0; i < 4; i++) { const u = C.unit(); C.shell([u[0] * 1.25, u[1] * 1.25, u[2] * 1.25], 120, 0.03, 0.35); }
     },
+    ranks(C) {
+      // the public board: 25 stems in score order (heights from the published scores), three attempts beside each top, 42 questions around the base
+      const S = [84.0, 82.5, 81.9, 78.8, 77.2, 75.8, 75.3, 73.9, 72.3, 71.1, 70.5, 69.9, 69.0, 65.2, 65.0, 59.4, 59.1, 58.1, 57.7, 56.8, 55.6, 52.4, 51.4, 51.4, 43.5];
+      S.forEach((v, i) => {
+        const a = i / S.length * 5.6, x = Math.cos(a) * 0.85, z = Math.sin(a) * 0.85, top = -0.9 + (v - 35) / 50 * 2;
+        C.tube([[x, -0.9, z], [x, top, z]], 700, 0.006, 0.5);
+        C.shell([x, top, z], i < 3 ? 520 : 300, i < 3 ? 0.06 : 0.045, 1);
+        for (let k = 0; k < 3; k++) { const b = k / 3 * 6.2831853; C.shell([x + Math.cos(b) * 0.09, top + 0.05, z + Math.sin(b) * 0.09], 60, 0.016, 0.7); }
+      });
+      for (let q = 0; q < 42; q++) { const a = q / 42 * 6.2831853; C.shell([Math.cos(a) * 1.05, -0.95, Math.sin(a) * 1.05], 70, 0.018, 0.45); }
+      C.ball([0, -0.9, 0], 2500, 0.55, 0.08);
+    },
     scroll(C) {
       for (let i = 0; i < C.n(34000); i++) {
         const t = C.r(), a = t * 6.2831853 * 4.5, rad = 0.25 + 0.7 * t;
@@ -871,7 +910,7 @@
     trajectory: [0.35, 0.3, -0.35], 'trajectory-34': [1.2, 0.8, 0.2], ontology: [0.4, 0.5, 0], grid: [0.55, 0.7, 0],
     span: [0.35, 0.4, 0], funnel: [0.45, 0.2, 0], tree: [0.35, 0.4, 0], clusters: [0.75, 0.3, 0],
     strata: [0.45, 0.3, 0], pillars: [0.3, 0.55, 0], scroll: [0.55, 0.5, 0],
-    orbits: [0.3, 0.4, 0], net: [0.35, 0.5, 0],
+    orbits: [0.3, 0.4, 0], net: [0.35, 0.5, 0], ranks: [0.35, 0.5, 0],
   };
 
   // ---------------------------------------------------------------- GL
